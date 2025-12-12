@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenify - Eco Cleaning Products</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ccf7cc; /* Light green */
+            color: #064d06;
+        }
+        header {
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {
+            margin: 0;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            max-width: 1200px;
+        }
+        .about {
+            background: #eaffea;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+        }
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            padding: 20px;
+            background: #b8f5b8;
+            border-top: 2px solid #89d789;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GREENIFY</h1>
+    <p>Eco-Friendly Cleaning Solutions</p>
+</header>
+
+<div class="container">
+
+    <section class="about">
+        <h2>About Our Company</h2>
+        <p>
+            Greenify is committed to providing high-quality, eco-friendly cleaning products 
+            that make your home fresh, hygienic, and safe.  
+            Our mission is to offer powerful cleaning solutions that are gentle on the environment.
+        </p>
+        <p><strong>Owner / CEO: Atif Imran</strong></p>
+    </section>
+
+    <h2 style="text-align:center;">Our Products</h2>
+
+    <div class="products">
+
+        <div class="product-card">
+            <img src="phenyl_white.png" alt="Greenify Phenyl">
+            <h3>Greenify Phenyl (White)</h3>
+        </div>
+
+        <div class="product-card">
+            <img src="dishwash_yellow.png" alt="Greenify Dish Wash">
+            <h3>Greenify Dish Wash (Yellow Lemon)</h3>
+        </div>
+
+        <div class="product-card">
+            <img src="handwash_pink.png" alt="Greenify Hand Wash">
+            <h3>Greenify Hand Wash (Pearl Pink Rose)</h3>
+        </div>
+
+        <div class="product-card">
+            <img src="floorcleaner_lavender.png" alt="Greenify Floor Cleaner">
+            <h3>Greenify Floor Cleaner (Light Pink Lavender)</h3>
+        </div>
+
+        <div class="product-card">
+            <img src="toiletcleaner_blue.png" alt="Greenify Toilet Cleaner">
+            <h3>Greenify Toilet Cleaner (Blue)</h3>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Customer Support: <strong>aquacare008@gmail.com</strong></p>
+</footer>
+
+</body>
+</html>
